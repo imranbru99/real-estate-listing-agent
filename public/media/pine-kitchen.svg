@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Ranch kitchen open to the dining bay</title>
+  <rect width="800" height="500" fill="#f7f3ea"/>
+    <rect x="40" y="160" width="400" height="150" fill="#fffdf8" stroke="#e4d9c8"/>
+    <rect x="480" y="200" width="260" height="120" fill="#e7d3b0"/>
+    <rect y="340" width="800" height="160" fill="#d2b48c"/>
+    <rect x="80" y="190" width="120" height="70" fill="#9dcebb"/>
+    <rect x="520" y="230" width="180" height="16" fill="#6b3a2a"/>
+    <circle cx="200" cy="120" r="22" fill="#f4e2b0"/>
+</svg>

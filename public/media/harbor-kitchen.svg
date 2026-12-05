@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Galley kitchen with white cabinets</title>
+  <rect width="800" height="500" fill="#eef3f6"/>
+    <rect x="40" y="160" width="720" height="120" fill="#ffffff" stroke="#c5d0d8"/>
+    <rect x="80" y="280" width="640" height="20" fill="#d9e2e8"/>
+    <rect y="340" width="800" height="160" fill="#cfd8df"/>
+    <rect x="120" y="200" width="70" height="50" fill="#b7d0e4"/>
+    <rect x="220" y="200" width="70" height="50" fill="#b7d0e4"/>
+    <rect x="520" y="190" width="120" height="70" fill="#9dcebb"/>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Craftsman exterior on Maple Ridge</title>
+  <rect width="800" height="500" fill="#d7ebe4"/>
+    <rect y="340" width="800" height="160" fill="#8fb56a"/>
+    <polygon points="120,250 400,90 680,250" fill="#3d4f3a"/>
+    <rect x="190" y="230" width="420" height="180" fill="#efe4d2"/>
+    <rect x="250" y="270" width="90" height="70" fill="#cfe3ea"/>
+    <rect x="460" y="270" width="90" height="70" fill="#cfe3ea"/>
+    <rect x="370" y="300" width="60" height="110" fill="#6b3a2a"/>
+    <rect x="150" y="300" width="28" height="110" fill="#2f6b45"/>
+    <circle cx="164" cy="250" r="46" fill="#2f6b45"/>
+</svg>

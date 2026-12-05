@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Covered ranch porch</title>
+  <rect width="800" height="500" fill="#d7ebe4"/>
+    <rect y="300" width="800" height="200" fill="#c4a574"/>
+    <rect x="140" y="180" width="520" height="180" fill="#efe4d2"/>
+    <rect x="140" y="150" width="520" height="36" fill="#5c4636"/>
+    <rect x="180" y="210" width="18" height="150" fill="#ffffff"/>
+    <rect x="300" y="210" width="18" height="150" fill="#ffffff"/>
+    <rect x="480" y="210" width="18" height="150" fill="#ffffff"/>
+    <rect x="600" y="210" width="18" height="150" fill="#ffffff"/>
+    <rect x="360" y="250" width="80" height="110" fill="#6b3a2a"/>
+    <circle cx="120" cy="250" r="40" fill="#2f6b45"/>
+</svg>

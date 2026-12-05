@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Fenced yard and live oak</title>
+  <rect width="800" height="500" fill="#cfe6f5"/>
+    <rect y="300" width="800" height="200" fill="#7da86a"/>
+    <rect x="80" y="220" width="16" height="160" fill="#6b4a2a"/>
+    <circle cx="88" cy="180" r="70" fill="#2f6b45"/>
+    <rect x="500" y="200" width="220" height="140" fill="#efe4d2"/>
+    <polygon points="480,200 610,110 740,200" fill="#8c4a1f"/>
+    <rect x="200" y="250" width="180" height="90" fill="#d8c39a"/>
+</svg>

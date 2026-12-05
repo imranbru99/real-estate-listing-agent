@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>End-unit townhouse on Oak Street</title>
+  <rect width="800" height="500" fill="#e7eef4"/>
+    <rect y="360" width="800" height="140" fill="#b7c4a8"/>
+    <rect x="180" y="120" width="200" height="260" fill="#d9c7a6"/>
+    <rect x="380" y="120" width="220" height="260" fill="#efe4d2"/>
+    <polygon points="160,140 290,60 420,140" fill="#5c4636"/>
+    <polygon points="360,140 500,50 620,140" fill="#3d4f3a"/>
+    <rect x="250" y="200" width="60" height="50" fill="#cfe3ea"/>
+    <rect x="450" y="200" width="70" height="50" fill="#cfe3ea"/>
+    <rect x="470" y="280" width="48" height="100" fill="#6b3a2a"/>
+</svg>

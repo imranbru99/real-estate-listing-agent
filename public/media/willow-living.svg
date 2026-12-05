@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Front living room with mantel</title>
+  <rect width="800" height="500" fill="#f3efe6"/>
+    <rect x="300" y="70" width="200" height="300" fill="#4a3428"/>
+    <rect x="340" y="120" width="120" height="150" fill="#1c1915"/>
+    <rect y="370" width="800" height="130" fill="#8d5a3c"/>
+    <rect x="80" y="180" width="160" height="190" fill="#1e4f86"/>
+    <rect x="100" y="200" width="120" height="80" fill="#d5e4f2"/>
+    <rect x="560" y="230" width="160" height="140" fill="#1f4a3a"/>
+</svg>

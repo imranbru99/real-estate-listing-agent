@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Kitchen toward the yard door</title>
+  <rect width="800" height="500" fill="#f7f1e4"/>
+    <rect x="60" y="150" width="500" height="160" fill="#fffdf8"/>
+    <rect x="80" y="180" width="160" height="90" fill="#b7d7c8"/>
+    <rect y="320" width="800" height="180" fill="#e0c48a"/>
+    <rect x="560" y="240" width="160" height="180" fill="#6b8f71"/>
+    <circle cx="640" cy="200" r="20" fill="#e7b089"/>
+</svg>

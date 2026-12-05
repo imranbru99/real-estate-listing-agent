@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Corner living room toward the bay</title>
+  <rect width="800" height="500" fill="#d5e4f2"/>
+    <rect x="60" y="40" width="300" height="320" fill="#8fb4d6"/>
+    <rect x="440" y="40" width="300" height="320" fill="#6f97bf"/>
+    <rect y="360" width="800" height="140" fill="#e7e1d6"/>
+    <rect x="180" y="390" width="220" height="70" fill="#1f4a3a"/>
+    <circle cx="700" cy="80" r="24" fill="#f4e2b0"/>
+</svg>

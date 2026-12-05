@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Living room fireplace and bookcases</title>
+  <rect width="800" height="500" fill="#efe6d6"/>
+    <rect x="280" y="80" width="240" height="280" fill="#6b3a2a"/>
+    <rect x="320" y="140" width="160" height="140" fill="#2a211c"/>
+    <rect y="360" width="800" height="140" fill="#c4a574"/>
+    <rect x="70" y="220" width="140" height="140" fill="#1f4a3a"/>
+    <rect x="590" y="220" width="140" height="140" fill="#1f4a3a"/>
+    <rect x="90" y="240" width="100" height="12" fill="#efe4d2"/>
+    <rect x="610" y="240" width="100" height="12" fill="#efe4d2"/>
+</svg>
